@@ -1,0 +1,8 @@
+{
+  "name": "TexaNotes",
+  "description": "Capture, organize, and manage your notes and academic resources efficiently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
